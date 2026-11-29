@@ -2,6 +2,18 @@
 
 PWA en español para llevar el mantenimiento de un coche. Cada persona empieza con un garaje vacío y registra su propio vehículo desde la pantalla de inicio. Funciona en móvil y ordenador, con HTML, CSS y JavaScript y sin dependencias de instalación.
 
+## La app en imágenes
+
+Estas capturas muestran un garaje de ejemplo. Las visitas, los kilómetros y los precios son ficticios. Al abrir tu propia copia, podrás configurar tu coche y registrar tu primera visita.
+
+![Mi garaje con el kilometraje del coche, las últimas visitas y el gasto acumulado en el taller](docs/banners/garaje.webp)
+
+![Historial de taller con cuatro visitas que coinciden con la búsqueda «aceite»](docs/banners/historial.webp)
+
+![Próxima revisión de aceite a los 153.400 km o el 15 de abril de 2027, lo que ocurra antes](docs/banners/mantenimiento.webp)
+
+![Presupuesto estimado de 150 a 250 euros con IVA para cambiar el aceite, su filtro y el líquido de frenos](docs/banners/presupuesto.webp)
+
 ## Empezar en tu ordenador
 
 1. Descarga el código con **Code → Download ZIP** y descomprime la carpeta.
@@ -25,7 +37,7 @@ Para instalarla en iPhone, abre esa dirección en Safari y selecciona **Comparti
 
 ## Dónde se guarda el historial
 
-Las visitas, la foto, los precios y las lecturas se guardan en el navegador, en este dispositivo y en la dirección de esta copia. El repositorio contiene únicamente la aplicación. Compartir la dirección de instalación permite que cada persona empiece su propio garaje. Quienes compartan el mismo perfil de navegador y la misma dirección verán los mismos registros. Borrar los datos de la web elimina el historial local.
+Las visitas, la foto, los precios y las lecturas se guardan en el navegador, en este dispositivo y en la dirección de esta copia. Compartir la dirección de instalación permite que cada persona empiece su propio garaje. Quienes compartan el mismo perfil de navegador y la misma dirección verán los mismos registros. Borrar los datos de la web elimina el historial local.
 
 ## Modificar la aplicación
 
